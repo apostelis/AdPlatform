@@ -19,16 +19,22 @@ import java.time.Instant;
 @AllArgsConstructor
 public class YouTubeDetailsEmbeddable {
 
+    @Column(name = "video_id")
     private String videoId;
 
+    @Column(name = "video_title")
     private String videoTitle;
 
+    @Column(name = "channel_id")
     private String channelId;
 
+    @Column(name = "channel_title")
     private String channelTitle;
 
+    @Column(name = "duration_seconds")
     private Integer durationSeconds;
 
+    @Column(name = "thumbnail_url")
     private String thumbnailUrl;
 
     @Column(name = "youtube_published_at")

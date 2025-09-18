@@ -18,7 +18,7 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class GeoTargetJpaEntity {
 
-    @Column(nullable = false)
+    @Column(name = "country_code", nullable = false)
     private String countryCode; // ISO country code (e.g., "US", "CA", "UK")
     
     private String region; // State, province, etc.
@@ -29,6 +29,7 @@ public class GeoTargetJpaEntity {
     
     private Double longitude;
     
+    @Column(name = "radius_km")
     private Integer radiusKm; // Radius in kilometers for proximity targeting
     
     @Column(nullable = false)

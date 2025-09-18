@@ -24,12 +24,16 @@ public class MoodTargetJpaEntity {
     @Column(nullable = false)
     private MoodJpaEnum mood;
     
+    @Column(name = "intensity_min")
     private Integer intensityMin; // 1-10 scale
     
+    @Column(name = "intensity_max")
     private Integer intensityMax; // 1-10 scale
     
+    @Column(name = "time_of_day")
     private String timeOfDay; // Morning, Afternoon, Evening, Night
     
+    @Column(name = "day_of_week")
     private String dayOfWeek; // Monday, Tuesday, etc.
     
     private String season; // Spring, Summer, Fall, Winter

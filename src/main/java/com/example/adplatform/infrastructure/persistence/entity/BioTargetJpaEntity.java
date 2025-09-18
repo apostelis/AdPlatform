@@ -20,8 +20,10 @@ import lombok.NoArgsConstructor;
 @AllArgsConstructor
 public class BioTargetJpaEntity {
 
+    @Column(name = "min_age")
     private Integer minAge;
     
+    @Column(name = "max_age")
     private Integer maxAge;
     
     @Enumerated(EnumType.STRING)
@@ -29,10 +31,12 @@ public class BioTargetJpaEntity {
     
     private String occupation;
     
+    @Column(name = "education_level")
     private String educationLevel;
     
     private String language;
     
+    @Column(name = "interest_category")
     private String interestCategory;
     
     @Column(nullable = false)

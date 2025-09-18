@@ -45,13 +45,13 @@ public class AdvertisementJpaEntity {
     @Column(nullable = false)
     private AdvertisementSource source;
 
-    @Column(nullable = false)
+    @Column(name = "source_identifier", nullable = false)
     private String sourceIdentifier; // File path or YouTube ID
 
-    @Column(nullable = false)
+    @Column(name = "created_at", nullable = false)
     private LocalDateTime createdAt;
 
-    @Column(nullable = false)
+    @Column(name = "updated_at", nullable = false)
     private LocalDateTime updatedAt;
 
     @Column(nullable = false)
@@ -68,7 +68,9 @@ public class AdvertisementJpaEntity {
     @Column(nullable = false)
     private int weight = 0;
 
+    @Column(name = "override_start")
     private LocalDateTime overrideStart;
+    @Column(name = "override_end")
     private LocalDateTime overrideEnd;
 
     @Embedded
